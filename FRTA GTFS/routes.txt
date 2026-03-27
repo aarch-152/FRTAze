@@ -1,0 +1,15 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+3788,2962,1,1 Dover / Somersworth / Berwick,3,EAD632,000000
+3789,2962,100,100 Somersworth / Berwick / Kittery (PNSY Gate 1),3,79CDCD,000000
+3790,2962,12,12 Rochester / Somersworth / Dover,3,144069,FFFFFF
+3791,2962,13,13 Dover / Portsmouth,3,24ABE2,000000
+3792,2962,14,14 Downtown Rochester / Park & Ride,3,CF2027,FFFFFF
+3793,2962,33,33 Downtown Dover / County Complex,3,00793E,FFFFFF
+4652,2962,33s,33 Downtown Dover / Portland Avenue,3,72BD44,FFFFFF
+3794,2962,34,34 Downtown Dover / Knox Marsh Rd.,3,913493,FFFFFF
+3795,2962,40,40 Islington / Borthwick Trolley,3,0C6B6D,FFFFFF
+3796,2962,41,41 Lafayette Trolley,3,DA226E,FFFFFF
+3797,2962,42,42 Pease Shuttle,3,FAA62C,000000
+3798,2962,43,43 Portsmouth / Newington,3,8781BD,000000
+3799,2962,44,44 Portsmouth / Kittery (PNSY Gate 1),3,F15A22,FFFFFF
+3800,2962,6,6 Farmington / Rochester,3,622060,FFFFFF
